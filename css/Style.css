@@ -1,0 +1,115 @@
+/* Color Theme Swatches in Hex */
+.Desert-landscape-with-blue-sky-on-the-background-1-hex { color: #025159; }
+.Desert-landscape-with-blue-sky-on-the-background-2-hex { color: #04BFBF; }
+.Desert-landscape-with-blue-sky-on-the-background-3-hex { color: #038C8C; }
+.Desert-landscape-with-blue-sky-on-the-background-4-hex { color: #BF9A78; }
+.Desert-landscape-with-blue-sky-on-the-background-5-hex { color: #8C452B; }
+body,html{
+    margin:0;
+    padding: 0;
+}
+
+body{
+    
+        background-image: linear-gradient(to bottom, #2e2d2d, #6c423c, #a75a3e, #d97b32, #ffa500);
+    background-attachment: fixed;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color:  #6c423c;
+    border: 3px SOLID black;
+}
+.chi_siamo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+nav{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+    color: white;
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+}
+nav ul li{
+    list-style: none;
+    margin-right:30px ;
+    font-size: larger;
+    color: white;
+    
+}
+.palestra img{
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    color: white;
+}
+main{
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    
+}
+main .palestra .foto{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    color: white;
+}
+.palestra{
+    display: flex;
+    width: fit-content;
+    background-color: rgb(212, 140, 6);
+    border-radius: 50px;
+    margin-right: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 5px ;
+    border:  3px solid black;
+   
+}
+
+.logo {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.img_logo {
+    width: 30%;
+}
+
+.img_logo img {
+    border: 1px solid black;
+    border-radius: 7px;
+    background-color: rgb(212, 140, 6);
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.frase_logo {
+    width: 40%;
+    text-align: center;
+}
+.footer{
+    border-color: black;
+}
+
+#chisiamo {
+    display: none;
+    
+}
